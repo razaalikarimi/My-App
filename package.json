@@ -10,6 +10,9 @@
     "start": "serve dist"
   },
   "dependencies": {
+    "@capacitor/android": "^8.1.0",
+    "@capacitor/cli": "^8.1.0",
+    "@capacitor/core": "^8.1.0",
     "@emailjs/browser": "^4.4.1",
     "@reduxjs/toolkit": "^2.5.0",
     "formik": "^2.4.6",

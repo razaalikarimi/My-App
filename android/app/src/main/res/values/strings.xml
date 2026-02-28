@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PortFolio</string>
+    <string name="title_activity_main">PortFolio</string>
+    <string name="package_name">com.my.portfolio</string>
+    <string name="custom_url_scheme">com.my.portfolio</string>
+</resources>
